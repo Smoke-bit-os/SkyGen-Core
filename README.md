@@ -6,7 +6,15 @@ Explore the gameplay and setup guides on the Aether Nexus SkyGen website. Websit
 
 [Open the SkyGen website](https://aether-nexus-skygen.piledegret32.chatgpt.site)
 
-## Latest test build — v0.10.101
+## Latest development test build — v0.10.147
+
+Chronicle Ground Placement Fix: dedicated compact-book placement validation and orphan-placement recovery. This test build also carries forward the Chronicle cinematic, narration, themed menus and district slime protection. The local package has passed archive validation; live Xbox/Realm verification remains pending.
+
+[Release notes and audit summary](docs/releases/Aether_Nexus_SkyGen_v0.10.147_Chronicle_Ground_Placement_Fix.md) · [SHA-256 checksum](releases/SHA256SUMS_v0.10.147.txt)
+
+**Availability:** The v0.10.147 package and full source archive have not yet been uploaded to GitHub. The latest downloadable test build in this repository remains v0.10.101.
+
+## Latest published downloadable test build — v0.10.101
 
 The latest test package includes the captured spawn and Nine Islands, Capture the Flag, King of the Hill, Generator Rush, 45-second queue windows, arena chunk loading, and the new Pro Shop utility items.
 
