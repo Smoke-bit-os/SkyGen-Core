@@ -6,7 +6,15 @@ Explore the gameplay and setup guides on the Aether Nexus SkyGen website. Websit
 
 [Open the SkyGen website](https://aether-nexus-skygen.piledegret32.chatgpt.site)
 
-## Latest development test build — v0.10.147
+## Current approved stable baseline — v0.10.148
+
+**STABLE — owner-approved December 2, 2026.** Following the Chronicle floor-height hotfix, the project owner reported: “Everything works as it should.” Preserve this exact package as the baseline for future development. No version bump, repackaging, or gameplay changes were made for this approval.
+
+[Stable release record and audit summary](docs/releases/Aether_Nexus_SkyGen_v0.10.148_STABLE.md) · [SHA-256 checksum](releases/SHA256SUMS_v0.10.148.txt)
+
+**Availability:** The v0.10.148 add-on and matching full source ZIP have not yet been uploaded to GitHub. The last published downloadable stable build remains v0.10.91.
+
+## Previous development test build — v0.10.147
 
 Chronicle Ground Placement Fix: dedicated compact-book placement validation and orphan-placement recovery. This test build also carries forward the Chronicle cinematic, narration, themed menus and district slime protection. The local package has passed archive validation; live Xbox/Realm verification remains pending.
 
@@ -22,7 +30,7 @@ The latest test package includes the captured spawn and Nine Islands, Capture th
 
 The source ZIP contains all 798 files from the package under `behavior_pack/` and `resource_pack/`. The package imports as v0.10.101 with its original test-build names.
 
-## Latest stable build — v0.10.91
+## Latest published downloadable stable build — v0.10.91
 
 The project owner cleared this build after gameplay testing. The Player Head Trophy Fix keeps placed heads at their anchors and blocks damage attributed to trophy displays.
 
