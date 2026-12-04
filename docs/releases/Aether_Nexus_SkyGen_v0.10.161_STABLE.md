@@ -9,7 +9,7 @@
 - Size: 31,455,378 bytes.
 - SHA-256: `04125ff111ec9d610dd14610bd99f93776989ba296c96af966ae5bb23a80fcf9`.
 - Both pack manifests identify version 0.10.161; original candidate naming and bytes are preserved.
-- Installer and matching source archive are not hosted in this repository yet.
+- Installer and matching source archive are published as GitHub release assets.
 
 ## Changelog since v0.10.148
 - v0.10.149–150: maintenance and unified Aether scoreboard/gear branding, retaining compatibility identifiers.
@@ -34,4 +34,6 @@ Back up the world before replacing packs. Use the exact approved package identif
 ## Matching source archive prepared
 The full source ZIP `Aether_Nexus_SkyGen_v0.10.161_Source.zip` (31,714,972 bytes) has been generated from the exact approved installer. All 1,202 files were individually compared by SHA-256 against the two embedded packs, with matching file paths and bytes. The ZIP passed CRC validation. Its SHA-256 is `73a6819cc6e274e9ddc3b275bc2db36f0821512c9f5a66056e908846d94df818`.
 
-Both binary artifacts remain pending upload; the published checksums identify the prepared files, not hosted downloads.
+Both binary artifacts were published on December 4, 2026. GitHub reports SHA-256 digests matching both recorded files.
+
+[Official stable release](https://github.com/Smoke-bit-os/SkyGen-Core/releases/tag/v0.10.161) · [Download MCADDON](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.10.161/Aether_Nexus_SkyGen_v0.10.161_Consolidated_Security_Test.mcaddon) · [Download matching source ZIP](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.10.161/Aether_Nexus_SkyGen_v0.10.161_Source.zip)

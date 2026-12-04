@@ -14,7 +14,11 @@ Includes unified Aether branding, the economy overhaul, anti-duplication mitigat
 
 [Stable release record and changelog](docs/releases/Aether_Nexus_SkyGen_v0.10.161_STABLE.md) · [SHA-256 checksum](releases/SHA256SUMS_v0.10.161.txt)
 
-**Availability:** The approved v0.10.161 installer and matching source archive are not yet uploaded to GitHub. The downloadable versions below remain unchanged. The checked-in source directories remain the historical v0.8.3 snapshot.
+**Availability:** Both approved v0.10.161 release assets are published and their SHA-256 digests match the recorded checksums. The checked-in source directories remain the historical v0.8.3 snapshot; use the matching source ZIP for current development.
+
+[Official stable release](https://github.com/Smoke-bit-os/SkyGen-Core/releases/tag/v0.10.161) · [Download MCADDON](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.10.161/Aether_Nexus_SkyGen_v0.10.161_Consolidated_Security_Test.mcaddon) · [Download matching source ZIP](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.10.161/Aether_Nexus_SkyGen_v0.10.161_Source.zip)
+
+[Development roadmap](docs/ROADMAP.md)
 
 ## Previous approved stable baseline — v0.10.148 (rollback)
 
@@ -22,7 +26,7 @@ Includes unified Aether branding, the economy overhaul, anti-duplication mitigat
 
 [Stable release record and audit summary](docs/releases/Aether_Nexus_SkyGen_v0.10.148_STABLE.md) · [SHA-256 checksum](releases/SHA256SUMS_v0.10.148.txt)
 
-**Availability:** The v0.10.148 add-on and matching full source ZIP have not yet been uploaded to GitHub. The last published downloadable stable build remains v0.10.91.
+**Availability:** The v0.10.148 add-on and matching full source ZIP have not yet been uploaded to GitHub. For earlier downloadable stable builds, see the history below.
 
 ## Previous development test build — v0.10.147
 
@@ -40,7 +44,7 @@ The latest test package includes the captured spawn and Nine Islands, Capture th
 
 The source ZIP contains all 798 files from the package under `behavior_pack/` and `resource_pack/`. The package imports as v0.10.101 with its original test-build names.
 
-## Latest published downloadable stable build — v0.10.91
+## Earlier published downloadable stable build — v0.10.91
 
 The project owner cleared this build after gameplay testing. The Player Head Trophy Fix keeps placed heads at their anchors and blocks damage attributed to trophy displays.
 

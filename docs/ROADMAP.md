@@ -1,23 +1,23 @@
-# SkyGen Core roadmap
+# Aether Nexus SkyGen — Development roadmap
 
-## Milestone 1 — Safe world and navigation
+Baseline: v0.10.161 STABLE, owner-approved and published December 4, 2026. Preserve original release assets, pack identities, existing player progression and economy data. Use separate development builds and owner acceptance before a new stable release.
 
-- Spawn platform, initial player rescue, three reserved hotbar tools
-- Teleport warm-up, visible countdown, cancellation, timeout cleanup and cooldown
-- Safe plot allocation, generation, and protection
-- Bedrock multiplayer testing and versioned package
+| Milestone | Status |
+|---|---|
+| v0.10.161 Economy and security overhaul | Published |
+| v0.11.0 Guilds and Achievements | Design stage |
+| v0.12.0 Nexus World Bosses | Planned |
+| v0.13.0 Nexus Expeditions | Planned |
+| Auction House and enhanced Auto Miner | Future |
+| v1.0.0 major release | Future |
 
-## Milestone 2 — Economy and generators
+## v0.11.0 proposed design scope (not implementation approval)
+- Guild identity, membership, invitations, roles, ownership transfer, disband and offline persistence.
+- Cooperative challenges and non-spendable guild XP, with no automatic alteration of plot permissions or PvP rules.
+- Permanent player achievements across existing systems, one-time reward claims and protection against farming.
+- Compass player menus and Admin Axe moderation tools, using existing Aether branding.
+- Explicit review of fees, capacity, reward amounts, shared assets, migration, performance and gameplay compatibility before coding.
+- No guild bank, shared plot or forced PvP changes by default; these remain design decisions.
 
-- Persistent Credits and Orbits balances (18,000,000 Credits = 1 Orbit)
-- Physical generator eggs, placement, upgrades and persistence
-- Server shop and transaction validation
-
-## Milestone 3 — Social systems
-
-- Player marketplace with escrow and secure trading
-- 50 ranks, rank labels above players, progression and benefits
-
-## Release criteria
-
-A milestone is not complete until tested inside Minecraft Bedrock, including a fresh void world and reconnect/rejoin cases.
+## Acceptance gates
+Source validation, targeted mock tests, clean-world gameplay testing, backup migration testing, multiplayer testing and owner approval. Native duplication mitigation is not a guarantee against every engine exploit.
