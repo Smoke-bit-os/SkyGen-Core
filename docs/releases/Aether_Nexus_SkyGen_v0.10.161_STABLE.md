@@ -30,3 +30,8 @@ Native Bedrock inventory transfers cannot be fully controlled through the add-on
 Back up the world before replacing packs. Use the exact approved package identified by the checksum, activate both matching packs, and verify behavior in a disposable copy before live Realm migration. Preserve v0.10.148 for rollback; do not assume downgrading an already migrated world is safe without restoring a corresponding backup.
 
 [Checksum](../../releases/SHA256SUMS_v0.10.161.txt) · [Previous stable release record](Aether_Nexus_SkyGen_v0.10.148_STABLE.md)
+
+## Matching source archive prepared
+The full source ZIP `Aether_Nexus_SkyGen_v0.10.161_Source.zip` (31,714,972 bytes) has been generated from the exact approved installer. All 1,202 files were individually compared by SHA-256 against the two embedded packs, with matching file paths and bytes. The ZIP passed CRC validation. Its SHA-256 is `73a6819cc6e274e9ddc3b275bc2db36f0821512c9f5a66056e908846d94df818`.
+
+Both binary artifacts remain pending upload; the published checksums identify the prepared files, not hosted downloads.
