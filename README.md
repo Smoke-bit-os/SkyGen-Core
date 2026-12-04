@@ -6,9 +6,19 @@ Explore the gameplay and setup guides on the Aether Nexus SkyGen website. Websit
 
 [Open the SkyGen website](https://aether-nexus-skygen.piledegret32.chatgpt.site)
 
-## Current approved stable baseline — v0.10.148
+## Current approved stable baseline — v0.10.161
 
-**STABLE — owner-approved December 2, 2026.** Following the Chronicle floor-height hotfix, the project owner reported: “Everything works as it should.” Preserve this exact package as the baseline for future development. No version bump, repackaging, or gameplay changes were made for this approval.
+**STABLE — owner-approved December 4, 2026.** The project owner reported: “Everything works as intended.” Preserve the exact consolidated security candidate package as the approved baseline; no repackaging or version bump was performed.
+
+Includes unified Aether branding, the economy overhaul, anti-duplication mitigations, persistent security diagnostics, inventory recovery safeguards, suspicious sale monitoring and gear lore performance improvements.
+
+[Stable release record and changelog](docs/releases/Aether_Nexus_SkyGen_v0.10.161_STABLE.md) · [SHA-256 checksum](releases/SHA256SUMS_v0.10.161.txt)
+
+**Availability:** The approved v0.10.161 installer and matching source archive are not yet uploaded to GitHub. The downloadable versions below remain unchanged. The checked-in source directories remain the historical v0.8.3 snapshot.
+
+## Previous approved stable baseline — v0.10.148 (rollback)
+
+**STABLE — owner-approved December 2, 2026.** Following the Chronicle floor-height hotfix, the project owner reported: “Everything works as it should.” Preserve this exact package as a rollback baseline. No version bump, repackaging, or gameplay changes were made for this approval.
 
 [Stable release record and audit summary](docs/releases/Aether_Nexus_SkyGen_v0.10.148_STABLE.md) · [SHA-256 checksum](releases/SHA256SUMS_v0.10.148.txt)
 
