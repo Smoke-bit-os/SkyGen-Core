@@ -18,7 +18,7 @@ All ten redesigned world bosses are integrated, with faster pursuit, adaptive at
 
 [Release page](https://github.com/Smoke-bit-os/SkyGen-Core/releases/tag/v0.14.5) · [Download MCADDON](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/Aether_Nexus_SkyGen_v0.14.5_Display_Name_Fix.mcaddon) · [Download matching source ZIP](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/Aether_Nexus_SkyGen_v0.14.5_Source.zip)
 
-[Actual ten-boss model showcase](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/Aether.Nexus.SkyGen.Boss.Front.Views.png) · [Official promotional artwork](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/B2EE1172-A161-4338-AC5C-7B1464B82ED5.png)
+[Actual ten-boss model showcase](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/Aether.Nexus.SkyGen.Boss.Front.Views.png) · [Official promotional artwork](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/Official.Promotional.Artwork.png)
 
 ## Current approved stable baseline — v0.10.161
 
