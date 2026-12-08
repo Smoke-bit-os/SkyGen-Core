@@ -6,6 +6,16 @@ Explore the gameplay and setup guides on the Aether Nexus SkyGen website. Websit
 
 [Open the SkyGen website](https://aether-nexus-skygen.piledegret32.chatgpt.site)
 
+## Latest development test — v0.14.5
+
+**ADVANCED TEN-BOSS TEST — initial gameplay feedback positive; full owner approval pending.**
+
+All ten redesigned world bosses are integrated, with faster pursuit, adaptive attack combinations, defensive movement, guards, vulnerabilities, enraged specials, immobilizing Queen webs, rebalanced rewards and individual battle music. The v0.14.5 cleanup adds seven-language boss-name localization and corrects pack version labels without changing combat gameplay.
+
+[Read v0.14.5 release notes and test status](docs/releases/Aether_Nexus_SkyGen_v0.14.5_Advanced_Ten_Boss_Test.md) · [SHA-256 checksums](releases/SHA256SUMS_v0.14.5.txt)
+
+**Availability:** Corrected installer and matching source archive prepared; GitHub binary upload pending. The approved stable baseline below is unchanged. Test in a disposable world.
+
 ## Current approved stable baseline — v0.10.161
 
 **STABLE — owner-approved December 4, 2026.** The project owner reported: “Everything works as intended.” Preserve the exact consolidated security candidate package as the approved baseline; no repackaging or version bump was performed.
