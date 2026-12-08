@@ -16,7 +16,11 @@ The preceding v0.14.4 checkpoint passed 43 mock regression scripts with 392,464 
 77 of 315 newly authored animation clips are connected as of the combined combat test; remaining clips, physical traveling projectiles, persistent hazards and the fourth combat phase are not complete.
 
 ## Distribution
-The release binaries are prepared locally but not yet uploaded to GitHub. Do not treat this record as a published downloadable release. Upload the corrected installer and matching source ZIP as a prerelease under tag `v0.14.5`. Verify against [SHA-256 checksums](../../releases/SHA256SUMS_v0.14.5.txt). Use a disposable Bedrock test world, activate both packs, and preserve the stable baseline and live Realm.
+The corrected installer, matching source ZIP and two showcase images were published on GitHub on December 8, 2026. Both binary asset digests match the [SHA-256 checksums](../../releases/SHA256SUMS_v0.14.5.txt). Full gameplay approval remains pending, regardless of the GitHub release badge. Use a disposable Bedrock test world, activate both packs, and preserve the stable baseline and live Realm.
+
+[Release page](https://github.com/Smoke-bit-os/SkyGen-Core/releases/tag/v0.14.5) · [Download MCADDON](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/Aether_Nexus_SkyGen_v0.14.5_Display_Name_Fix.mcaddon) · [Download matching source ZIP](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/Aether_Nexus_SkyGen_v0.14.5_Source.zip)
+
+[Actual ten-boss model showcase](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/Aether.Nexus.SkyGen.Boss.Front.Views.png) · [Official promotional artwork](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/B2EE1172-A161-4338-AC5C-7B1464B82ED5.png)
 
 Files:
 - `Aether_Nexus_SkyGen_v0.14.5_Display_Name_Fix.mcaddon`
