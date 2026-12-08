@@ -14,7 +14,11 @@ All ten redesigned world bosses are integrated, with faster pursuit, adaptive at
 
 [Read v0.14.5 release notes and test status](docs/releases/Aether_Nexus_SkyGen_v0.14.5_Advanced_Ten_Boss_Test.md) · [SHA-256 checksums](releases/SHA256SUMS_v0.14.5.txt)
 
-**Availability:** Corrected installer and matching source archive prepared; GitHub binary upload pending. The approved stable baseline below is unchanged. Test in a disposable world.
+**Availability:** Both v0.14.5 release binaries are published on GitHub and their reported SHA-256 digests match the recorded checksums. This is a gameplay test candidate, not a newly approved stable baseline. Test in a disposable world.
+
+[Release page](https://github.com/Smoke-bit-os/SkyGen-Core/releases/tag/v0.14.5) · [Download MCADDON](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/Aether_Nexus_SkyGen_v0.14.5_Display_Name_Fix.mcaddon) · [Download matching source ZIP](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/Aether_Nexus_SkyGen_v0.14.5_Source.zip)
+
+[Actual ten-boss model showcase](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/Aether.Nexus.SkyGen.Boss.Front.Views.png) · [Official promotional artwork](https://github.com/Smoke-bit-os/SkyGen-Core/releases/download/v0.14.5/B2EE1172-A161-4338-AC5C-7B1464B82ED5.png)
 
 ## Current approved stable baseline — v0.10.161
 
@@ -44,11 +48,11 @@ Chronicle Ground Placement Fix: dedicated compact-book placement validation and 
 
 [Release notes and audit summary](docs/releases/Aether_Nexus_SkyGen_v0.10.147_Chronicle_Ground_Placement_Fix.md) · [SHA-256 checksum](releases/SHA256SUMS_v0.10.147.txt)
 
-**Availability:** The v0.10.147 package and full source archive have not yet been uploaded to GitHub. The latest downloadable test build in this repository remains v0.10.101.
+**Availability:** The v0.10.147 package and full source archive have not yet been uploaded to GitHub. For the current downloadable test build, see v0.14.5 above.
 
-## Latest published downloadable test build — v0.10.101
+## Earlier published downloadable test build — v0.10.101
 
-The latest test package includes the captured spawn and Nine Islands, Capture the Flag, King of the Hill, Generator Rush, 45-second queue windows, arena chunk loading, and the new Pro Shop utility items.
+This historical test package includes the captured spawn and Nine Islands, Capture the Flag, King of the Hill, Generator Rush, 45-second queue windows, arena chunk loading, and the new Pro Shop utility items.
 
 [Download the v0.10.101 add-on](releases/Aether_Nexus_SkyGen_v0.10.101_Pro_Shop_Items_Test.mcaddon) · [Download its full source ZIP](releases/Aether_Nexus_SkyGen_v0.10.101_Source.zip) · [Read the setup and release notes](docs/releases/Aether_Nexus_SkyGen_v0.10.101_Pro_Shop_Items_Test.md) · [Check SHA-256 hashes](releases/SHA256SUMS_v0.10.101.txt)
 
